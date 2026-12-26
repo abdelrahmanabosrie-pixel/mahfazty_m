@@ -1,0 +1,9 @@
+name: mahfazti
+publish_to: none
+environment: {sdk: ">=3.3.0 <4.0.0"}
+dependencies:
+  flutter: {sdk: flutter}
+  http: ^1.2.0
+  uuid: ^4.4.0
+  google_fonts: ^6.2.0
+flutter: {uses-material-design: true}
